@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langgraph
+langchain-google-genai
+pydantic
+pydantic-settings
+python-dotenv
+requests
+pandas
+kagglehub
